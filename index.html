@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ÉLORA — Beyond Fragrance, Beyond Ordinary. Discover haute parfumerie crafted to express your individuality." />
+  <title>ÉLORA | Beyond Fragrance, Beyond Ordinary</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Montserrat (Refined Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Subtle Luxury Ambient Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-container container" aria-label="Main Navigation">
+      <a href="#home" class="brand-logo" aria-label="ÉLORA Home">
+        <span class="logo-text">ÉLORA</span>
+        <span class="logo-sub">PARIS</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#collection" class="nav-link">Collection</a></li>
+        <li><a href="#story" class="nav-link">Our Story</a></li>
+        <li><a href="#fragrance" class="nav-link">Fragrance</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="bag-btn" id="bagToggleBtn" aria-label="Open shopping bag" aria-haspopup="dialog">
+          <svg class="bag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7z"></path>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="bag-count" id="bagCount" aria-live="polite">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <span class="mobile-eyebrow">Haute Parfumerie</span>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#collection" class="mobile-nav-link">Collection</a></li>
+        <li><a href="#categories" class="mobile-nav-link">Categories</a></li>
+        <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+        <li><a href="#bestsellers" class="mobile-nav-link">Best Sellers</a></li>
+        <li><a href="#fragrance" class="mobile-nav-link">Fragrance</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <p class="mobile-tagline">Beyond Fragrance, Beyond Ordinary.</p>
+        <a href="mailto:concierge@elora-parfums.com" class="mobile-contact">concierge@elora-parfums.com</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <!-- Ambient Background Lighting & Floating Decorative Elements -->
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-glow hero-glow--primary"></div>
+        <div class="hero-glow hero-glow--secondary"></div>
+        <div class="hero-orbit hero-orbit--one"></div>
+        <div class="hero-orbit hero-orbit--two"></div>
+        <span class="floating-mote mote-1"></span>
+        <span class="floating-mote mote-2"></span>
+        <span class="floating-mote mote-3"></span>
+        <span class="floating-mote mote-4"></span>
+      </div>
+
+      <!-- Three.js Procedural 3D Luxury Perfume Composition -->
+      <canvas id="hero-canvas" class="hero-canvas" aria-label="Interactive 3D ÉLORA luxury perfume flacon"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-row reveal-hero">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow">Haute Parfumerie &middot; Grasse &amp; Paris</span>
+          </div>
+
+          <h1 class="hero-title reveal-hero">
+            Discover Your<br />
+            <em>Signature Scent.</em>
+          </h1>
+
+          <p class="hero-tagline reveal-hero">Beyond Fragrance, Beyond Ordinary.</p>
+
+          <p class="hero-description reveal-hero">
+            An extraordinary fragrance experience crafted to express your individuality.
+          </p>
+
+          <div class="hero-actions reveal-hero">
+            <a href="#collection" class="btn btn-primary">
+              <span>Explore Collection</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#story" class="btn btn-outline">Discover More</a>
+          </div>
+
+          <div class="hero-metrics reveal-hero">
+            <div class="metric-item">
+              <span class="metric-value">28%</span>
+              <span class="metric-label">Extrait Concentration</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">14h+</span>
+              <span class="metric-label">Velvet Sillage</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">Rare Botanicals</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Perfume Bottle Visual Stage + 3D Interaction Showcase -->
+        <div class="hero-visual reveal-hero">
+          <div class="hero-stage">
+            <div class="hero-arch-frame">
+              <img
+                src="assets/images/hero-bottle.jpg"
+                alt="ÉLORA signature sculptural burgundy crystal perfume bottle with champagne gold cap"
+                class="hero-bottle-img"
+                loading="eager"
+              />
+              <div class="hero-stage-vignette" aria-hidden="true"></div>
+            </div>
+
+            <!-- Floating Luxury Editorial Cards -->
+            <div class="hero-float-card hero-float-card--top">
+              <span class="float-label">Signature Edition</span>
+              <strong class="float-title">ÉLORA N&deg; 01</strong>
+              <span class="float-meta">Extrait de Parfum &middot; 100 ml</span>
+            </div>
+
+            <div class="hero-float-card hero-float-card--bottom">
+              <span class="float-dot" aria-hidden="true"></span>
+              <div>
+                <span class="float-label">Interactive 3D Atelier</span>
+                <span class="float-meta">Move cursor to explore light &amp; form</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#collection" class="scroll-indicator" aria-label="Scroll to Featured Collection">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ===================== EDITORIAL RIBBON ===================== -->
+    <div class="editorial-ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>BEYOND FRAGRANCE, BEYOND ORDINARY</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>HAUTE PARFUMERIE</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>SMALL-BATCH MACERATION</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>GRASSE BOTANICAL EXTRACTS</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>TIMELESS INDIVIDUALITY</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>BEYOND FRAGRANCE, BEYOND ORDINARY</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>HAUTE PARFUMERIE</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>SMALL-BATCH MACERATION</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>GRASSE BOTANICAL EXTRACTS</span>
+        <span class="ribbon-star">&#10022;</span>
+        <span>TIMELESS INDIVIDUALITY</span>
+      </div>
+    </div>
+
+    <!-- ===================== FEATURED COLLECTION ===================== -->
+    <section class="section collection-section" id="collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Signature Collection</span>
+          <h2 class="section-title">The Art of Fragrance</h2>
+          <p class="section-subtitle">
+            Three iconic compositions sculpted from rare petals, aged woods, and luminous nocturnal resins.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <!-- Product 1: ÉLORA ROSE -->
+          <article class="featured-card reveal" data-product-id="elora-rose">
+            <div class="featured-media">
+              <span class="featured-edition">N&deg; 01</span>
+              <img
+                src="assets/images/elora-rose.jpg"
+                alt="ÉLORA ROSE luxury perfume bottle"
+                class="featured-img"
+                loading="lazy"
+              />
+              <div class="featured-media-glow" aria-hidden="true"></div>
+            </div>
+            <div class="featured-body">
+              <div class="featured-meta">
+                <span class="product-category">Floral Elegance</span>
+                <span class="product-price">$89</span>
+              </div>
+              <h3 class="product-name">ÉLORA ROSE</h3>
+              <p class="product-desc">
+                A delicate floral fragrance inspired by timeless romance.
+              </p>
+              <div class="featured-footer">
+                <button type="button" class="btn btn-text view-details-btn" data-product-id="elora-rose">
+                  <span>View Details</span>
+                  <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: ÉLORA OUD -->
+          <article class="featured-card featured-card--elevated reveal" data-product-id="elora-oud">
+            <div class="featured-media">
+              <span class="featured-edition">N&deg; 02</span>
+              <img
+                src="assets/images/elora-oud.jpg"
+                alt="ÉLORA OUD luxury perfume bottle"
+                class="featured-img"
+                loading="lazy"
+              />
+              <div class="featured-media-glow" aria-hidden="true"></div>
+            </div>
+            <div class="featured-body">
+              <div class="featured-meta">
+                <span class="product-category">Woody Intensity</span>
+                <span class="product-price">$120</span>
+              </div>
+              <h3 class="product-name">ÉLORA OUD</h3>
+              <p class="product-desc">
+                A rich and captivating scent with warm woody character.
+              </p>
+              <div class="featured-footer">
+                <button type="button" class="btn btn-text view-details-btn" data-product-id="elora-oud">
+                  <span>View Details</span>
+                  <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: ÉLORA NOIR -->
+          <article class="featured-card reveal" data-product-id="elora-noir">
+            <div class="featured-media">
+              <span class="featured-edition">N&deg; 03</span>
+              <img
+                src="assets/images/elora-noir.jpg"
+                alt="ÉLORA NOIR luxury perfume bottle"
+                class="featured-img"
+                loading="lazy"
+              />
+              <div class="featured-media-glow" aria-hidden="true"></div>
+            </div>
+            <div class="featured-body">
+              <div class="featured-meta">
+                <span class="product-category">Oriental Luxury</span>
+                <span class="product-price">$105</span>
+              </div>
+              <h3 class="product-name">ÉLORA NOIR</h3>
+              <p class="product-desc">
+                A mysterious fragrance with an unforgettable presence.
+              </p>
+              <div class="featured-footer">
+                <button type="button" class="btn btn-text view-details-btn" data-product-id="elora-noir">
+                  <span>View Details</span>
+                  <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FRAGRANCE CATEGORIES ===================== -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Olfactory Families</span>
+            <h2 class="section-title">Find Your Fragrance</h2>
+          </div>
+          <p class="section-subtitle">
+            Explore four distinct scent worlds curated to mirror your mood, season, and personal aura.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <a href="#bestsellers" class="category-card reveal" data-category="floral">
+            <img src="assets/images/cat-floral.jpg" alt="Floral fragrance botanicals — velvet rose petals and jasmine" class="category-img" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span class="category-index">01</span>
+              <h3 class="category-title">Floral</h3>
+              <p class="category-notes">Damask Rose &middot; Jasmine &middot; Peony</p>
+              <span class="category-cta">Explore Family &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#bestsellers" class="category-card reveal" data-category="woody">
+            <img src="assets/images/cat-woody.jpg" alt="Woody fragrance botanicals — cedarwood, sandalwood and amber resin" class="category-img" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span class="category-index">02</span>
+              <h3 class="category-title">Woody</h3>
+              <p class="category-notes">Atlas Cedar &middot; Sandalwood &middot; Vetiver</p>
+              <span class="category-cta">Explore Family &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#bestsellers" class="category-card reveal" data-category="citrus">
+            <img src="assets/images/cat-citrus.jpg" alt="Fresh and Citrus fragrance botanicals — bergamot and neroli blossoms" class="category-img" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span class="category-index">03</span>
+              <h3 class="category-title">Fresh &amp; Citrus</h3>
+              <p class="category-notes">Bergamot &middot; Neroli &middot; White Tea</p>
+              <span class="category-cta">Explore Family &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#bestsellers" class="category-card reveal" data-category="oriental">
+            <img src="assets/images/cat-oriental.jpg" alt="Oriental and Oud fragrance botanicals — agarwood, saffron and frankincense" class="category-img" loading="lazy" />
+            <div class="category-overlay"></div>
+            <div class="category-content">
+              <span class="category-index">04</span>
+              <h3 class="category-title">Oriental &amp; Oud</h3>
+              <p class="category-notes">Laotian Oud &middot; Saffron &middot; Amber</p>
+              <span class="category-cta">Explore Family &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BRAND STORY ===================== -->
+    <section class="section story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-frame">
+            <img
+              src="assets/images/brand-story.jpg"
+              alt="ÉLORA perfumery atelier still life with crystal flacons on burgundy velvet"
+              class="story-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="story-badge">
+            <span class="story-badge-year">EST. PARIS</span>
+            <span class="story-badge-text">Hand-Macerated<br />in Small Batches</span>
+          </div>
+        </div>
+
+        <div class="story-content reveal">
+          <span class="eyebrow">Our Maison</span>
+          <h2 class="section-title">Crafted to Leave an Impression.</h2>
+
+          <p class="story-lead">
+            At ÉLORA, fragrance is more than a scent. It is an expression of identity, emotion and unforgettable moments. Every creation is inspired by the beauty of individuality.
+          </p>
+
+          <p class="story-body">
+            Born from a devotion to classical Grasse perfumery and modern architectural minimalism, each ÉLORA extrait undergoes twelve weeks of quiet maceration before being hand-poured into heavy faceted crystal flacons.
+          </p>
+
+          <div class="story-pillars">
+            <div class="pillar">
+              <span class="pillar-num">I.</span>
+              <div>
+                <h4>Rare Harvests</h4>
+                <p>Ethically sourced petals, woods, and resins distilled at peak bloom.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">II.</span>
+              <div>
+                <h4>Artisanal Maceration</h4>
+                <p>Aged in dark glass vessels to achieve seamless depth and longevity.</p>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-outline" id="storyModalBtn">
+            <span>Discover Our Story</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BEST SELLERS ===================== -->
+    <section class="section bestsellers-section" id="bestsellers">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Curated Favorites</span>
+          <h2 class="section-title">Most Loved Fragrances</h2>
+          <p class="section-subtitle">
+            Timeless signatures cherished around the world. Select your extrait and add it directly to your bag.
+          </p>
+        </div>
+
+        <div class="bestsellers-grid">
+          <!-- Best Seller 1 -->
+          <article class="product-card reveal" data-category="floral" data-product-id="elora-rose">
+            <div class="product-card-media">
+              <span class="product-badge">Best Seller</span>
+              <img src="assets/images/elora-rose.jpg" alt="ÉLORA ROSE Eau de Parfum" class="product-card-img" loading="lazy" />
+              <button type="button" class="quick-view-btn view-details-btn" data-product-id="elora-rose" aria-label="View details for ÉLORA ROSE">
+                Quick View
+              </button>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category">Floral Elegance</span>
+              <div class="product-card-row">
+                <h3 class="product-card-title">ÉLORA ROSE</h3>
+                <span class="product-card-price">$89</span>
+              </div>
+              <p class="product-card-notes">Damask Rose &middot; Pink Pepper &middot; White Musk</p>
+              <button type="button" class="btn btn-bag add-to-bag-btn" data-product-id="elora-rose">
+                <span class="btn-bag-label">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Best Seller 2 -->
+          <article class="product-card reveal" data-category="woody" data-product-id="elora-oud">
+            <div class="product-card-media">
+              <span class="product-badge">Iconic</span>
+              <img src="assets/images/elora-oud.jpg" alt="ÉLORA OUD Extrait de Parfum" class="product-card-img" loading="lazy" />
+              <button type="button" class="quick-view-btn view-details-btn" data-product-id="elora-oud" aria-label="View details for ÉLORA OUD">
+                Quick View
+              </button>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category">Woody Intensity</span>
+              <div class="product-card-row">
+                <h3 class="product-card-title">ÉLORA OUD</h3>
+                <span class="product-card-price">$120</span>
+              </div>
+              <p class="product-card-notes">Aged Oud &middot; Atlas Cedar &middot; Smoked Amber</p>
+              <button type="button" class="btn btn-bag add-to-bag-btn" data-product-id="elora-oud">
+                <span class="btn-bag-label">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Best Seller 3 -->
+          <article class="product-card reveal" data-category="oriental" data-product-id="elora-noir">
+            <div class="product-card-media">
+              <span class="product-badge">Signature</span>
+              <img src="assets/images/elora-noir.jpg" alt="ÉLORA NOIR Extrait de Parfum" class="product-card-img" loading="lazy" />
+              <button type="button" class="quick-view-btn view-details-btn" data-product-id="elora-noir" aria-label="View details for ÉLORA NOIR">
+                Quick View
+              </button>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category">Oriental Luxury</span>
+              <div class="product-card-row">
+                <h3 class="product-card-title">ÉLORA NOIR</h3>
+                <span class="product-card-price">$105</span>
+              </div>
+              <p class="product-card-notes">Black Orchid &middot; Saffron &middot; Velvet Incense</p>
+              <button type="button" class="btn btn-bag add-to-bag-btn" data-product-id="elora-noir">
+                <span class="btn-bag-label">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Best Seller 4 -->
+          <article class="product-card reveal" data-category="citrus" data-product-id="elora-lumiere">
+            <div class="product-card-media">
+              <span class="product-badge">New</span>
+              <img src="assets/images/elora-lumiere.jpg" alt="ÉLORA LUMIÈRE Eau de Parfum" class="product-card-img" loading="lazy" />
+              <button type="button" class="quick-view-btn view-details-btn" data-product-id="elora-lumiere" aria-label="View details for ÉLORA LUMIÈRE">
+                Quick View
+              </button>
+            </div>
+            <div class="product-card-body">
+              <span class="product-category">Fresh &amp; Citrus</span>
+              <div class="product-card-row">
+                <h3 class="product-card-title">ÉLORA LUMIÈRE</h3>
+                <span class="product-card-price">$95</span>
+              </div>
+              <p class="product-card-notes">Calabrian Bergamot &middot; Neroli &middot; Golden Amber</p>
+              <button type="button" class="btn btn-bag add-to-bag-btn" data-product-id="elora-lumiere">
+                <span class="btn-bag-label">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FRAGRANCE EXPERIENCE ===================== -->
+    <section class="section experience-section" id="fragrance">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Olfactory Architecture</span>
+          <h2 class="section-title">Every Scent Tells a Story.</h2>
+          <p class="section-subtitle">
+            Explore how an ÉLORA composition unfolds across the skin—from the luminous first whisper to the lingering nocturnal trail.
+          </p>
+        </div>
+
+        <!-- Fragrance Selector Pills -->
+        <div class="scent-switcher reveal" role="tablist" aria-label="Select fragrance to explore notes">
+          <button type="button" class="scent-tab active" role="tab" aria-selected="true" data-scent="elora-rose">ÉLORA ROSE</button>
+          <button type="button" class="scent-tab" role="tab" aria-selected="false" data-scent="elora-oud">ÉLORA OUD</button>
+          <button type="button" class="scent-tab" role="tab" aria-selected="false" data-scent="elora-noir">ÉLORA NOIR</button>
+        </div>
+
+        <div class="experience-grid reveal">
+          <!-- Animated Concentric Olfactory Visual -->
+          <div class="aura-stage" aria-hidden="true">
+            <div class="aura-rings" id="auraRings" data-active-level="top">
+              <div class="aura-ring aura-ring--base"></div>
+              <div class="aura-ring aura-ring--heart"></div>
+              <div class="aura-ring aura-ring--top"></div>
+              <div class="aura-core">
+                <span class="aura-core-label" id="auraCoreLabel">TOP NOTES</span>
+                <strong class="aura-core-scent" id="auraCoreScent">First Impression</strong>
+                <span class="aura-core-time" id="auraCoreTime">0 – 15 Minutes</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Three-Level Notes Accordion/Cards -->
+          <div class="notes-levels" id="notesLevels">
+            <article class="note-card active" data-level="top" tabindex="0">
+              <div class="note-card-header">
+                <div class="note-badge">01</div>
+                <div>
+                  <span class="note-timing">Opening Whisper &middot; 0–15 min</span>
+                  <h3 class="note-title">Top Notes</h3>
+                </div>
+                <span class="note-indicator" aria-hidden="true"></span>
+              </div>
+              <p class="note-desc" data-note-desc="top">
+                A sparkling veil of pink peppercorn, crisp Calabrian bergamot, and dewy lychee that captivates the senses at first touch.
+              </p>
+              <div class="note-tags" data-note-tags="top">
+                <span>Pink Pepper</span>
+                <span>Calabrian Bergamot</span>
+                <span>Dewy Lychee</span>
+              </div>
+            </article>
+
+            <article class="note-card" data-level="heart" tabindex="0">
+              <div class="note-card-header">
+                <div class="note-badge">02</div>
+                <div>
+                  <span class="note-timing">The Soul &middot; 15 min – 4 hrs</span>
+                  <h3 class="note-title">Heart Notes</h3>
+                </div>
+                <span class="note-indicator" aria-hidden="true"></span>
+              </div>
+              <p class="note-desc" data-note-desc="heart">
+                Velvet Damask rose absolute intertwined with midnight jasmine petals and soft blush peony, forming a poetic floral signature.
+              </p>
+              <div class="note-tags" data-note-tags="heart">
+                <span>Damask Rose</span>
+                <span>Midnight Jasmine</span>
+                <span>Blush Peony</span>
+              </div>
+            </article>
+
+            <article class="note-card" data-level="base" tabindex="0">
+              <div class="note-card-header">
+                <div class="note-badge">03</div>
+                <div>
+                  <span class="note-timing">Lasting Sillage &middot; 4 – 14+ hrs</span>
+                  <h3 class="note-title">Base Notes</h3>
+                </div>
+                <span class="note-indicator" aria-hidden="true"></span>
+              </div>
+              <p class="note-desc" data-note-desc="base">
+                Warm cashmere woods, golden ambergris, and sheer white musk anchor the composition with an intimate, unforgettable trail.
+              </p>
+              <div class="note-tags" data-note-tags="base">
+                <span>Cashmere Wood</span>
+                <span>Golden Amber</span>
+                <span>White Musk</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER SECTION ===================== -->
+    <section class="section newsletter-section" id="contact">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div class="newsletter-glow" aria-hidden="true"></div>
+          <span class="eyebrow">Private Invitation</span>
+          <h2 class="section-title">Enter the World of ÉLORA.</h2>
+          <p class="newsletter-desc">
+            Be the first to discover new fragrances, exclusive collections and special experiences.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="input-group">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="newsletterEmail"
+                name="email"
+                class="newsletter-input"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              />
+              <button type="submit" class="btn btn-primary newsletter-btn">
+                <span>Subscribe</span>
+              </button>
+            </div>
+            <p class="form-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="newsletter-note">
+            By subscribing, you agree to receive curated dispatches from Maison ÉLORA. Unsubscribe at any time.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="logo-text">ÉLORA</span>
+          <span class="logo-sub">PARIS</span>
+        </a>
+        <p class="footer-tagline">Beyond Fragrance, Beyond Ordinary.</p>
+        <p class="footer-desc">
+          An independent luxury perfumery crafting timeless olfactory signatures from the world's finest botanical harvests.
+        </p>
+        <div class="social-links" aria-label="Social Media">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="ÉLORA on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+              <circle cx="12" cy="12" r="4.2"></circle>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle>
+            </svg>
+          </a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="ÉLORA on Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"></circle>
+              <path d="M9.5 19.5l1.8-6.8m-1-2.2c0-2 1.5-3.5 3.4-3.5 1.8 0 3 1.2 3 3 0 2.2-1.3 4-3 4-.9 0-1.6-.5-1.8-1.2"></path>
+            </svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="ÉLORA on Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z"></path>
+            </svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="ÉLORA on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect>
+              <polygon points="10 9.5 15.5 12 10 14.5 10 9.5" fill="currentColor" stroke="none"></polygon>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#bestsellers">Best Sellers</a></li>
+          <li><a href="#fragrance">Fragrance</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Signatures</h3>
+        <ul class="footer-links">
+          <li><a href="#collection" class="view-details-btn" data-product-id="elora-rose">ÉLORA ROSE</a></li>
+          <li><a href="#collection" class="view-details-btn" data-product-id="elora-oud">ÉLORA OUD</a></li>
+          <li><a href="#collection" class="view-details-btn" data-product-id="elora-noir">ÉLORA NOIR</a></li>
+          <li><a href="#bestsellers" class="view-details-btn" data-product-id="elora-lumiere">ÉLORA LUMIÈRE</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Atelier &amp; Contact</h3>
+        <ul class="footer-contact">
+          <li>24 Rue Saint-Honoré, 75001 Paris</li>
+          <li><a href="mailto:concierge@elora-parfums.com">concierge@elora-parfums.com</a></li>
+          <li><a href="tel:+33142685500">+33 1 42 68 55 00</a></li>
+          <li>Mon – Sat &middot; 10:00 – 19:30 CET</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">&copy; 2026 ÉLORA Haute Parfumerie. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#contact">Privacy Policy</a>
+          <a href="#contact">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== SHOPPING BAG DRAWER ===================== -->
+  <div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagDrawerTitle" aria-hidden="true">
+    <div class="bag-drawer-header">
+      <div>
+        <span class="eyebrow">Your Selection</span>
+        <h2 id="bagDrawerTitle">Shopping Bag</h2>
+      </div>
+      <button type="button" class="icon-close-btn" id="bagCloseBtn" aria-label="Close shopping bag">&times;</button>
+    </div>
+
+    <div class="bag-items" id="bagItems">
+      <!-- Populated dynamically via main.js -->
+    </div>
+
+    <div class="bag-drawer-footer">
+      <div class="bag-summary-row">
+        <span>Complimentary Gift Wrapping</span>
+        <span class="text-gold">Included</span>
+      </div>
+      <div class="bag-summary-row bag-total-row">
+        <span>Subtotal</span>
+        <strong id="bagSubtotal">$0</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">
+        <span>Proceed to Checkout</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================== PRODUCT DETAILS MODAL ===================== -->
+  <div class="modal-backdrop" id="productModalBackdrop" aria-hidden="true"></div>
+  <div class="luxury-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductName" aria-hidden="true">
+    <button type="button" class="icon-close-btn modal-close" id="productModalClose" aria-label="Close product details">&times;</button>
+    <div class="modal-grid">
+      <div class="modal-media">
+        <img id="modalProductImg" src="assets/images/elora-rose.jpg" alt="ÉLORA fragrance bottle" />
+      </div>
+      <div class="modal-content">
+        <span class="eyebrow" id="modalProductCategory">Floral Elegance</span>
+        <h2 class="modal-title" id="modalProductName">ÉLORA ROSE</h2>
+        <p class="modal-price" id="modalProductPrice">$89</p>
+        <p class="modal-desc" id="modalProductDesc"></p>
+
+        <div class="modal-notes">
+          <div class="modal-note-row">
+            <span class="modal-note-label">Top</span>
+            <span class="modal-note-val" id="modalTopNotes"></span>
+          </div>
+          <div class="modal-note-row">
+            <span class="modal-note-label">Heart</span>
+            <span class="modal-note-val" id="modalHeartNotes"></span>
+          </div>
+          <div class="modal-note-row">
+            <span class="modal-note-label">Base</span>
+            <span class="modal-note-val" id="modalBaseNotes"></span>
+          </div>
+        </div>
+
+        <div class="modal-meta-row">
+          <span>Extrait de Parfum &middot; 100 ml</span>
+          <span>Made in Grasse, France</span>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-full" id="modalAddToBagBtn">
+          <span>Add to Bag</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== BRAND STORY MODAL ===================== -->
+  <div class="modal-backdrop" id="storyModalBackdrop" aria-hidden="true"></div>
+  <div class="luxury-modal luxury-modal--story" id="storyModal" role="dialog" aria-modal="true" aria-labelledby="storyModalTitle" aria-hidden="true">
+    <button type="button" class="icon-close-btn modal-close" id="storyModalClose" aria-label="Close Maison story">&times;</button>
+    <div class="story-modal-inner">
+      <span class="eyebrow">Maison ÉLORA &middot; Heritage</span>
+      <h2 class="modal-title" id="storyModalTitle">Beyond Fragrance, Beyond Ordinary.</h2>
+      <p>
+        Founded in Paris with deep roots in the flower fields of Grasse, ÉLORA was conceived as an intimate antidote to fleeting trends. We compose scents as wearable architecture—balancing rare natural absolutes with restrained, modern clarity.
+      </p>
+      <p>
+        Every bottle begins with hand-selected harvests: Damask roses gathered at dawn, sustainably aged Laotian oud, and cold-pressed Calabrian bergamot. Our blends rest for twelve weeks in darkness before being bottled in custom-cut crystal crowned with brushed champagne gold.
+      </p>
+      <div class="story-modal-quote">
+        &ldquo;A truly unforgettable perfume does not announce itself—it lingers in memory long after the room falls quiet.&rdquo;
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== TOAST NOTIFICATION ===================== -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <!-- ===================== BACK TO TOP BUTTON ===================== -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path>
+      <path d="M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <!-- Application Scripts -->
+  <script src="js/three-scene.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
